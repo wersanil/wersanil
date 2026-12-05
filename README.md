@@ -5,9 +5,9 @@
                 `+oooo:                  Role: Systems & Backend Engineer
                `+oooooo:                 Kernel Dev: NovaX (#![no_std] Rust)
                -+oooooo+:                Shell: zsh + starship
-             `/:-:++oooo+:               Editor: Neovim / Cursor
+             `/:-:++oooo+:               Editor: VS Codium
             `/++++/+++++++:              Focus: Bare-metal, Concurrency, APIs
-           `/++++++++++++++:
+           `/++++++++++++++:             AI Agent: OpenCode
           `/+++ooooooooooooo/`
          ./ooosssso++osssssso+`
         .oossssso-````/ossssss+`
