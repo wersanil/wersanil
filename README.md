@@ -4,7 +4,7 @@
                  `ooo/                   OS: CachyOS Linux x86_64
                 `+oooo:                  Role: Systems & Backend Engineer
                `+oooooo:                 Kernel Dev: NovaX (#![no_std] Rust)
-               -+oooooo+:                Shell: zsh + starship
+               -+oooooo+:                Shell: fish + starship
              `/:-:++oooo+:               Editor: VS Codium
             `/++++/+++++++:              Focus: Bare-metal, Concurrency, APIs
            `/++++++++++++++:             AI Agent: OpenCode
